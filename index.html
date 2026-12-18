@@ -1,0 +1,599 @@
+<!doctype html>
+<html lang="de-AT" data-type="service" data-radius="soft" data-buttons="solid" data-motion>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>VLS Valentin Stickler: Reels für Betriebe in Wien</title>
+<meta name="description" content="Valentin Stickler plant, dreht und schneidet Reels für Betriebe und Marken in Wien. Zehn Reels mit über 1,9 Millionen Aufrufen, mit Aufrufen und Likes zu jedem Video.">
+<meta property="og:type" content="profile">
+<meta property="og:locale" content="de_AT">
+<meta property="og:title" content="VLS Valentin Stickler: Reels für Betriebe in Wien">
+<meta property="og:description" content="Zehn Reels, geplant, gedreht und geschnitten von einer Person. Zusammen über 1,9 Millionen Aufrufe.">
+<meta property="og:image" content="https://vls-socialmedia.at/share.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="img/favicon.png" type="image/png">
+<meta name="theme-color" content="#0e0e0f">
+<link rel="canonical" href="https://vls-socialmedia.at/">
+<meta name="site-kind" content="other">
+<meta name="page-type" content="service">
+<link rel="preload" href="fonts/schibsted-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/system.css">
+<link rel="stylesheet" href="assets/ui/cards.css">
+<link rel="stylesheet" href="assets/motion/motion.css">
+<link rel="stylesheet" href="assets/layout/layout.css">
+<style>
+  /* Schrift lokal (keine Drittserver, wie in der Datenschutzerklärung zugesagt) */
+  @font-face { font-family: "Schibsted Grotesk"; font-style: normal; font-weight: 400 700; font-display: swap; src: url("fonts/schibsted-latin-ext.woff2") format("woff2"); unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF; }
+  @font-face { font-family: "Schibsted Grotesk"; font-style: normal; font-weight: 400 700; font-display: swap; src: url("fonts/schibsted-latin.woff2") format("woff2"); unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+  /* start.mjs brand --page service --bg #ffffff --ink #0e0e0f --accent #1a4be0 --surface #f1f1ef --muted #5d5d63 --type schibsted --radius soft
+     Blau aus dem VLS-Logo (#1A4BE0); auf Schwarz bleibt der Hauptknopf blau */
+  :root {
+    --p-bg: #ffffff; --p-surface: #f1f1ef; --p-ink: #0e0e0f; --p-muted: #5d5d63;
+    --p-accent: #1a4be0; --p-accent-ink: #ffffff; --p-action: #1a4be0; --p-action-ink: #ffffff;
+    --p-inv-bg: #0e0e0f; --p-inv-surface: #1b1b1c; --p-inv-ink: #ffffff; --p-inv-muted: #a3a3a8;
+    --p-inv-accent: #ffffff; --p-inv-accent-ink: #0e0e0f; --p-inv-action: #1a4be0; --p-inv-action-ink: #ffffff;
+    --font-display: "Schibsted Grotesk", system-ui, sans-serif;
+    --font-text: "Schibsted Grotesk", system-ui, sans-serif;
+    --display-weight: 400;
+    --display-tracking: -0.035em;
+    --display-tracking-xl: -0.042em;
+    --ly-scale: 0.98;
+  }
+  .legal details { border-top: 1px solid var(--line); }
+  .legal details:last-of-type { border-bottom: 1px solid var(--line); }
+  .legal summary { cursor: pointer; padding: 16px 0; font-weight: 600; min-height: 44px; list-style: none; text-decoration: underline; text-underline-offset: 4px; }
+  .legal summary::-webkit-details-marker { display: none; }
+  .legal-body { padding: 4px 0 24px; max-width: 76ch; }
+  .legal-body p { margin: 0 0 14px; color: var(--muted); overflow-wrap: anywhere; }
+  .legal-body a, .legal-body strong { color: var(--ink); }
+  .legal { margin-top: 48px; }
+</style>
+<script>document.documentElement.classList.add('m-enter');setTimeout(()=>document.documentElement.classList.add('m-enter-done'),700)</script>
+<script>document.documentElement.classList.add('mo-js');setTimeout(()=>document.documentElement.classList.add('mo-safe'),2500)</script>
+<link rel="modulepreload" href="assets/moments/moments.js">
+<link rel="modulepreload" href="assets/moments/lib.js">
+<link rel="modulepreload" href="assets/moments/pinned-chapters/moment.js">
+<link rel="modulepreload" href="assets/moments/picture-develops/moment.js">
+<style>
+  /* ---------- Bildsprache nach uncolr.com: Schwarz und Weiß, große Grotesk in Versalien, ein Blau aus dem Logo ---------- */
+  :root { --t-h1: clamp(38px, 5.6vw + 8px, 92px); --t-h2: clamp(34px, 4.4vw + 6px, 76px); }
+  h1, h2 { text-transform: uppercase; font-weight: 500; letter-spacing: -0.045em; line-height: .94; hyphens: manual; }
+  h2 { max-width: 16ch; }
+
+  /* Kopfzeile schwarz, Logo statt Text */
+  .nav { --bg: var(--p-inv-bg); --ink: var(--p-inv-ink); --muted: var(--p-inv-muted); --line: rgba(255,255,255,.12); --surface: var(--p-inv-surface); --action: var(--p-inv-action); --action-ink: var(--p-inv-action-ink); }
+  .nav__logo img { height: 30px; width: auto; display: block; }
+  .nav__link { text-transform: uppercase; letter-spacing: .02em; font-size: 14px; }
+  .nav__menu { background: var(--p-inv-bg); }
+  @media (max-width: 639px) { .nav__logo img { height: 24px; } }
+
+  .ground-inverse :focus-visible, .nav :focus-visible { outline-color: #fff; }
+
+  /* Hero: schwarz, Überschrift links über sieben Spalten, das stärkste Reel rechts */
+  .hero.hero--split { background: var(--p-inv-bg); }
+  .hero--split .hero__grid { align-items: stretch; }
+  .hero--split .hero__text { display: flex; flex-direction: column; justify-content: space-between; min-height: 100%; }
+  .hero--split .hero__text h1 { font-size: var(--t-h1); max-width: 11ch; text-wrap: initial; }
+  .hero__foot { display: grid; gap: var(--s-6); }
+  .hero__foot .hero__lead { max-width: 44ch; color: var(--ink); }
+  .hero--split .hero__media { position: relative; border-radius: var(--r-lg); overflow: hidden; background: #000; }
+  .hero__media video, .hero__media .reelplay__poster { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; display: block; }
+  .hero__media .ly-float { background: var(--p-inv-bg); color: #fff; border-color: rgba(255,255,255,.14); }
+  @media (max-width: 1023px) {
+    .hero--split .hero__text { min-height: 0; justify-content: flex-start; gap: var(--s-5); }
+    .hero__foot { gap: var(--s-5); }
+    .hero--split .hero__text h1 { max-width: 14ch; }
+  }
+
+  /* Abspielen per Klick (Arbeit ist Video, kein Autoplay mit Ton) */
+  .reelplay { position: absolute; inset: 0; display: grid; place-items: center; cursor: pointer; border: 0; padding: 0; background: none; color: #fff; }
+  .reelplay__disc { width: 64px; height: 64px; border-radius: 50%; background: #fff; color: #0e0e0f; display: grid; place-items: center; transition: transform var(--m-in, 150ms) ease; }
+  .reelplay:hover .reelplay__disc { transform: scale(1.06); }
+  .reelplay:focus-visible { outline: 2px solid #fff; outline-offset: -6px; border-radius: var(--r-lg); }
+  .reelplay[hidden] { display: none; }
+
+  /* Reels als Raster mit Zahlen (wie die Projektkarten bei uncolr: Tags, Pfeil, dazu die Performance) */
+  .work-head { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); column-gap: 24px; align-items: start; margin-bottom: var(--s-5); }
+  .work-head h2 { grid-column: 1 / span 4; }
+  .work-head p { grid-column: 4 / span 2; margin: 0; font-size: var(--t-lead); line-height: 1.45; }
+  .reels { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 24px; list-style: none; margin: 0; padding: 0; }
+  .reel { display: grid; gap: var(--s-3); align-content: start; }
+  .reel__frame { position: relative; aspect-ratio: 3 / 4; border-radius: var(--r-lg); overflow: hidden; background: #000; }
+  .reel__frame > img, .reel__frame > video { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; display: block; transition: transform 600ms cubic-bezier(.2,.7,.2,1); }
+  @media (hover: hover) and (pointer: fine) { .reel:hover .reel__frame > img { transform: scale(1.03); } }
+  .reel__frame .reelplay__disc { width: 48px; height: 48px; }
+  .reel__ig { position: absolute; top: 12px; right: 12px; z-index: 2; width: 36px; height: 36px; border-radius: 50%; background: #fff; color: #0e0e0f; display: grid; place-items: center; }
+  .reel__ig svg { width: 14px; height: 14px; transition: transform 150ms ease; }
+  .reel__ig:hover svg { transform: translate(1px, -1px); }
+  .reel__tags { display: flex; flex-wrap: wrap; gap: 6px; margin: 0; padding: 0; list-style: none; }
+  .reel__tags li { font-size: 13px; font-weight: 500; line-height: 1; padding: 6px 10px; border-radius: 999px; background: var(--surface); }
+  .reel h3 { font-size: 16px; line-height: 1.3; letter-spacing: -0.01em; font-weight: 500; margin: 0; }
+  .reel__hook { margin: -4px 0 0; font-size: 14px; line-height: 1.4; color: var(--muted); display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; min-height: 2.8em; }
+  .reel__views { font-family: var(--font-display); font-size: clamp(24px, 1.9vw, 30px); line-height: 1; letter-spacing: -0.03em; margin: 0; }
+  .reel__views span { font-size: 14px; letter-spacing: 0; color: var(--muted); margin-left: 4px; }
+  .reel__more { margin: 0; font-size: 14px; line-height: 1.4; color: var(--muted); }
+  @media (max-width: 1279px) { .reels, .work-head { column-gap: 16px; } .reels { gap: 16px; } .reel h3 { font-size: 15px; } .reel__views { font-size: 22px; } .reel__more { font-size: 13px; } .reel__tags li { padding: 5px 8px; } }
+  @media (max-width: 1023px) {
+    .work-head { display: grid; grid-template-columns: 1fr; row-gap: var(--s-4); }
+    .work-head h2, .work-head p { grid-column: 1; }
+    .reels { grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 12px; }
+    .reel__tags { display: none; }
+    .reel__frame .reelplay__disc { width: 40px; height: 40px; }
+    .reel__ig { width: 32px; height: 32px; top: 8px; right: 8px; }
+  }
+  @media (max-width: 639px) { .reels { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px 12px; } .reel__views { font-size: 22px; } .reel__frame { aspect-ratio: 6 / 7; } .reel h3, .reel__hook, .reel__more { display: none !important; } }
+
+  /* Zahlen als ein großer Satz */
+  #zahlen > .wrap { display: flex; flex-direction: column; }
+  #zahlen .t-lead { margin: 0; }
+  #zahlen h2 { max-width: 20ch; }
+  .zahlen__foot { margin-top: auto; }
+  #zahlen { display: flex; flex-direction: column; }
+  #zahlen > .wrap { flex: 1 0 auto; }
+  .bignum { margin: 0; padding-top: var(--s-6); font-family: var(--font-display); font-weight: 500; font-size: clamp(64px, 13.8vw, 200px); line-height: 1; letter-spacing: -0.055em; color: var(--accent); white-space: nowrap; }
+  .bignum > span { display: block; }
+  .bignum__short { display: none; }
+  @media (max-width: 639px) { .bignum { font-size: 33vw; line-height: .9; } .bignum__full { display: none; } .bignum__short { display: block; } .bignum__short > span { display: block; } }
+  @media (max-width: 1023px) { #zahlen .t-lead { grid-column: 1 / -1; margin-top: var(--s-5); } }
+
+  /* Leistungen: schwarze Fläche, große Liste links, Drehfoto rechts */
+  .svc { list-style: none; margin: var(--s-6) 0 0; padding: 0; display: grid; }
+  .svc li { display: grid; grid-template-columns: minmax(0, 1fr); gap: var(--s-2); padding: var(--s-4) 0; border-top: 1px solid var(--line); }
+  .svc li:last-child { border-bottom: 1px solid var(--line); }
+  .svc__name { font-family: var(--font-display); font-weight: 500; letter-spacing: -0.035em; line-height: 1; font-size: clamp(28px, 2.4vw + 6px, 44px); margin: 0; }
+  .svc p { margin: 0; color: var(--muted); max-width: 46ch; }
+  .develop { margin: 0; border-radius: var(--r-lg); overflow: hidden; aspect-ratio: 3 / 4; align-self: start; }
+  .develop > img { display: block; width: 100%; height: 100%; object-fit: cover; }
+  @media (max-width: 1023px) { .develop { height: auto; min-height: 0; aspect-ratio: 16 / 9; margin-top: var(--s-6); grid-column: 1 / -1; } }
+
+  /* Über mich */
+  .partners { margin: var(--s-7) 0 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; }
+  .partners > div { display: flex; align-items: center; justify-content: center; min-width: 0; height: 96px; background: var(--p-inv-bg); border-radius: var(--r-md); padding: 16px; }
+  .partners img { display: block; width: auto; max-width: 80%; object-fit: contain; }
+  .partners picture { display: contents; }
+  .partners > div:nth-child(1) img { height: 34px; }
+  .partners > div:nth-child(2) img { height: 22px; }
+  .partners > div:nth-child(3) img { height: 40px; }
+  .portrait { margin: 0; border-radius: var(--r-lg); overflow: hidden; height: 100%; min-height: 420px; }
+  .portrait img { width: 100%; height: 100%; object-fit: cover; object-position: 50% 15%; display: block; }
+  @media (max-width: 1023px) { .portrait { height: auto; min-height: 0; aspect-ratio: 16 / 10; margin-top: var(--s-6); grid-column: 1 / -1; } .portrait img { object-position: 50% 20%; } .partners { margin-top: var(--s-6); } }
+  @media (max-width: 639px) { .partners > div { height: 72px; } .partners > div:nth-child(1) img { height: 24px; } .partners > div:nth-child(2) img { height: 18px; } .partners > div:nth-child(3) img { height: 28px; } }
+
+  /* Arbeitsweise (pinned-chapters) */
+  #konzept .mo-pc__visual.mo-pc__visual--lit { background: var(--surface); color: var(--ink); }
+  .funnel { width: 100%; display: grid; gap: 12px; justify-items: center; }
+  .funnel__row { width: var(--w); display: flex; align-items: baseline; justify-content: center; gap: 12px; padding: 22px 16px; border-radius: var(--r-md, 12px); background: color-mix(in srgb, var(--ink) 8%, transparent); }
+  .funnel__row:nth-child(2) { background: color-mix(in srgb, var(--accent) 22%, transparent); }
+  .funnel__row:nth-child(3) { background: var(--accent); color: #fff; }
+  .funnel__row b { font-family: var(--font-display); font-weight: 500; font-size: clamp(20px, 2vw, 28px); letter-spacing: -0.01em; }
+  .funnel__row span { font-size: var(--t-small); }
+  @media (max-width: 639px) {
+    main > #konzept[data-moment]:not(.is-live) { min-height: calc(2 * 100lvh); }
+    #konzept .mo-pc__visual.mo-pc__visual--lit { aspect-ratio: auto; padding: 16px; }
+    #konzept .funnel { gap: 8px; }
+    #konzept .funnel__row { padding: 12px; }
+  }
+
+  /* Footer: schwarz, das VLS-Zeichen groß unten rechts */
+  .closing__cta .section-head--split h2 { max-width: 14ch; }
+  .footer__legal { justify-content: space-between; align-items: flex-end; }
+  .footer__legal-links { display: flex; flex-wrap: wrap; gap: var(--s-4) var(--s-6); }
+  .footer__big { display: block; line-height: 0; }
+  .footer__big img { width: clamp(150px, 22vw, 320px); height: auto; display: block; }
+  .closing__cta .section-head--split { align-items: flex-end; }
+  @media (max-width: 639px) { .footer__legal { flex-direction: column-reverse; align-items: flex-start; } .closing__cta .btn { width: 100%; } }
+
+
+  /* Feinschliff der Höhen an Tablet und Handy */
+  @media (min-width: 1024px) { #ueber .grid { min-height: calc(100svh - 192px); } }
+  @media (max-width: 1279px) { .work-head { margin-bottom: var(--s-3); } }
+  @media (max-width: 1023px) { .svc { margin-top: var(--s-5); } .svc li { padding: var(--s-3) 0; } }
+  @media (max-width: 639px) {
+    #arbeit.g2 > .wrap { display: block; }
+    #arbeit .wrap > .reels { margin-top: 16px; }
+    h1 { overflow-wrap: break-word; hyphens: auto; }
+    .reel__hook { display: block; min-height: 0; }
+    .nav__bar { gap: 12px; }
+    .nav__logo img { height: 20px; }
+    #ueber .portrait { aspect-ratio: 4 / 3; margin-top: var(--s-5); }
+    #ueber .portrait img { object-position: 50% 20%; }
+    #ueber .partners { margin-top: var(--s-5); }
+    #ueber .partners > div { height: 48px; }
+    #ueber .stack-4 { margin-top: var(--s-5) !important; }
+  }
+
+  /* nie abschneiden: Abschnitte mindestens bildschirmhoch, sie wachsen mit dem Inhalt */
+  main > section:not(.hero):not([data-moment]), footer.closing { height: auto; min-height: calc(var(--h, 1) * 100vh); min-height: calc(var(--h, 1) * 100svh); }
+  @media (max-width: 639px) {
+    main > section:not(.hero):not([data-moment]) { min-height: calc(var(--hm, var(--h, 1)) * 100vh); min-height: calc(var(--hm, var(--h, 1)) * 100lvh); display: flex; flex-direction: column; }
+    main > section.section:not(.hero):not([data-moment]) > .wrap { flex: 1 0 auto; height: auto; display: block; }
+    main > section.section:not(.hero):not([data-moment]) .fill { height: auto; min-height: 0; }
+  }
+  main > section.section:not(.hero):not([data-moment]) > .wrap { height: auto; }
+  @media (max-height: 820px) { main > section.hero { height: auto; min-height: 100vh; min-height: 100svh; } }
+</style>
+</head>
+<body>
+<!-- type: service (Valentin Stickler, VLS, Reels für Betriebe in Wien)
+     Vorlage des Inhabers: uncolr.com (Schwarz-Weiß, große Grotesk in Versalien, Projektraster mit Tags, schwarzer Footer mit großem Zeichen)
+     deal: hero split (photo gezogen, neu gezogen: kein Foto mit 1920 px), Text span-7, das stärkste Reel span-4 (ein 9:16-Reel füllt keine sechs Spalten);
+     nav nav-mega; close close-type; footer footer-columns auf schwarzem Grund (footer--dark wie die Vorlage); rhythm space, dazu eine dark-band (Leistungen) nach der Vorlage;
+     buttons solid; mark: das VLS-Logo des Inhabers; palette: Logo-Farben über start.mjs brand (Schwarz, Weiß, VLS-Blau); type schibsted
+     (newsreader zuerst gezogen: eine Serife passt nicht zum Grotesk-Logo und zur Vorlage)
+     moments: picture-develops in #leistungen, pinned-chapters in #konzept -->
+<header class="nav">
+  <div class="wrap nav__bar">
+    <a class="skip-link" href="#top">Zum Inhalt</a>
+    <a class="nav__logo" href="#top"><img src="img/vls-logo-weiss-nav.png" srcset="img/vls-logo-weiss-nav-sm.png 227w, img/vls-logo-weiss-nav.png 364w" sizes="(max-width: 639px) 114px, 171px" alt="VLS Social Media Wien" width="364" height="64"></a>
+    <nav class="nav__links" aria-label="Hauptmenü">
+      <div class="nav__item">
+        <a class="nav__link" href="#arbeit">Reels <svg class="chev" viewBox="0 0 12 12" aria-hidden="true"><path d="M3 4.5l3 3 3-3" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+        <div class="nav__menu">
+          <div class="wrap grid">
+            <div class="menu-col span-3">
+              <p class="t-label">Reels</p>
+              <a href="#arbeit">Zehn Reels<span>mit Aufrufen, Likes und Kommentaren</span></a>
+              <a href="#zahlen">Die Zahlen<span>über 1,9 Millionen Aufrufe zusammen</span></a>
+            </div>
+            <div class="menu-col span-3">
+              <p class="t-label">Kunden</p>
+              <a href="#arbeit">Viral House<span>Werbe-Reels für @wien_eu</span></a>
+              <a href="#arbeit">doc2you und Music &amp; Media School<span>laufende Betreuung</span></a>
+            </div>
+            <a class="menu-card span-3 start-10" href="#kontakt">
+              <div class="panel"><img class="frame__img" src="img/selbsttest-anruf.jpg" alt="Zwei Darsteller stoppen beim Selbsttest für doc2you die Zeit eines Anrufs" width="720" height="540" loading="lazy"></div>
+              <span class="t-card">15 Minuten Call</span>
+              <span class="t-small muted">kostenlos, mit drei Ideen für deinen Account</span>
+            </a>
+          </div>
+        </div>
+      </div>
+      <div class="nav__item"><a class="nav__link" href="#leistungen">Leistungen</a></div>
+      <div class="nav__item"><a class="nav__link" href="#ueber">Über mich</a></div>
+      <div class="nav__item"><a class="nav__link" href="#konzept">Arbeitsweise</a></div>
+    </nav>
+    <div class="nav__actions">
+      <a class="btn btn--primary" href="https://calendly.com/stickler-business/new-meeting" target="_blank" rel="noopener">Call buchen</a>
+    </div>
+    <button class="nav__toggle" type="button" aria-expanded="false" aria-label="Menü">
+      <svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true"><path d="M2 5h14M2 13h14" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+    </button>
+  </div>
+</header>
+
+<main id="top">
+  <section class="hero hero--split ground-inverse" data-enter aria-labelledby="hero-h">
+    <div class="wrap"><div class="hero-text grid hero__grid">
+      <div class="hero__text span-6">
+        <h1 id="hero-h">Reels für Betriebe in Wien</h1>
+        <div class="hero__foot">
+          <p class="hero__lead">Ich bin Valentin Stickler. Ich plane deine Videos, drehe bei dir vor Ort und schneide sie selbst, für Betriebe und Marken in Wien.</p>
+          <div class="btn-row">
+            <a class="btn btn--primary" href="https://calendly.com/stickler-business/new-meeting" target="_blank" rel="noopener">Call buchen<svg class="m-arrow" viewBox="0 0 12 12" aria-hidden="true"><path class="m-arrow__stem" d="M1 6h8"/><path class="m-arrow__head" d="M4.5 2.5 8 6l-3.5 3.5"/></svg></a>
+            <a class="btn btn--secondary" href="#arbeit">Reels ansehen</a>
+          </div>
+        </div>
+      </div>
+      <div class="hero__media span-5 start-8" data-player>
+        <img class="reelplay__poster" src="thumbs/st-01.jpg" alt="Standbild aus dem Skit Can I see your Marathon time" width="480" height="852" fetchpriority="high">
+        <video src="video/st-01.mp4" width="540" height="960" playsinline loop controls preload="none" aria-label="Video: Can I see your Marathon time?" hidden></video>
+        <button class="reelplay" type="button" aria-label="Reel abspielen: Can I see your Marathon time?"><span class="reelplay__disc"><svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true"><path d="M5 3.2v11.6L14.5 9z" fill="currentColor"/></svg></span></button>
+        <div class="ly-float">
+          <div class="ly-float__row"><span>@stickley_running</span><span>Instagram</span></div>
+          <div class="ly-float__title">729.121 Aufrufe, 26.706 Likes</div>
+        </div>
+      </div>
+    </div></div>
+  </section>
+
+  <section class="section g2" id="arbeit" aria-labelledby="arbeit-h">
+    <div class="wrap">
+      <div>
+        <div class="work-head">
+          <h2 id="arbeit-h">Zehn Reels und ihre Zahlen</h2>
+        </div>
+        <ul class="reels">
+          <li class="reel" data-player>
+            <div class="reel__frame">
+              <img src="img/posters/st-01-360.jpg" srcset="img/posters/st-01-360.jpg 360w, thumbs/st-01.jpg 480w" sizes="(max-width: 639px) 46vw, (max-width: 1279px) 18vw, 237px" alt="Standbild aus dem Skit Can I see your Marathon time" width="480" height="852" loading="lazy">
+              <video src="video/st-01.mp4" playsinline loop controls preload="none" aria-label="Video: Can I see your Marathon time?" hidden></video>
+              <button class="reelplay" type="button" aria-label="Reel abspielen: Skit für meinen Laufkanal"><span class="reelplay__disc"><svg width="16" height="16" viewBox="0 0 18 18" aria-hidden="true"><path d="M5 3.2v11.6L14.5 9z" fill="currentColor"/></svg></span></button>
+              <a class="reel__ig" href="https://www.instagram.com/reel/DZdHAyHo7s7/" target="_blank" rel="noopener" aria-label="Skit für meinen Laufkanal auf Instagram ansehen"><svg viewBox="0 0 14 14" aria-hidden="true"><path d="M4 10 10 4M5 4h5v5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+            </div>
+            <h3>Skit-Reel für meinen Laufkanal</h3>
+            <p class="reel__hook">„Can I see your Marathon time?“</p>
+            <p class="reel__views">729.121<span>Aufrufe</span></p>
+            <p class="reel__more">26.706 Likes, 76 Kommentare, 3.205 Shares</p>
+          </li>
+          <li class="reel" data-player>
+            <div class="reel__frame">
+              <img src="img/posters/st-02-360.jpg" srcset="img/posters/st-02-360.jpg 360w, thumbs/st-02.jpg 480w" sizes="(max-width: 639px) 46vw, (max-width: 1279px) 18vw, 237px" alt="Standbild aus dem Reel Traurigster Moment all year" width="480" height="852" loading="lazy">
+              <video src="video/st-02.mp4" playsinline loop controls preload="none" aria-label="Video: Traurigster Moment all year" hidden></video>
+              <button class="reelplay" type="button" aria-label="Reel abspielen: Relatable-Reel für meinen Laufkanal"><span class="reelplay__disc"><svg width="16" height="16" viewBox="0 0 18 18" aria-hidden="true"><path d="M5 3.2v11.6L14.5 9z" fill="currentColor"/></svg></span></button>
+              <a class="reel__ig" href="https://www.instagram.com/reel/DcLYPySIHGr/" target="_blank" rel="noopener" aria-label="Relatable-Reel für meinen Laufkanal auf Instagram ansehen"><svg viewBox="0 0 14 14" aria-hidden="true"><path d="M4 10 10 4M5 4h5v5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+            </div>
+            <h3>Relatable-Reel für meinen Laufkanal</h3>
+            <p class="reel__hook">„Traurigster Moment all year“</p>
+            <p class="reel__views">679.785<span>Aufrufe</span></p>
+            <p class="reel__more">10.729 Likes, 59 Kommentare, 1.550 Shares</p>
+          </li>
+          <li class="reel" data-player>
+            <div class="reel__frame">
+              <img src="img/posters/vh-03-360.jpg" srcset="img/posters/vh-03-360.jpg 360w, thumbs/vh-03.jpg 540w" sizes="(max-width: 639px) 46vw, (max-width: 1279px) 18vw, 237px" alt="Standbild aus dem Reel über das Bubble Planet Erlebnismuseum in Wien" width="540" height="960" loading="lazy">
+              <video src="video/vh-03.mp4" playsinline loop controls preload="none" aria-label="Video: Wiens neues Bällebad für Erwachsene" hidden></video>
+              <button class="reelplay" type="button" aria-label="Reel abspielen: Bubble Planet für Viral House"><span class="reelplay__disc"><svg width="16" height="16" viewBox="0 0 18 18" aria-hidden="true"><path d="M5 3.2v11.6L14.5 9z" fill="currentColor"/></svg></span></button>
+              <a class="reel__ig" href="https://www.instagram.com/reel/De4fssAkj2Q/" target="_blank" rel="noopener" aria-label="Bubble Planet für Viral House auf Instagram ansehen"><svg viewBox="0 0 14 14" aria-hidden="true"><path d="M4 10 10 4M5 4h5v5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+            </div>
+            <h3>Reel über Bubble Planet für Viral House</h3>
+            <p class="reel__hook">„Wiens neues Bällebad für Erwachsene“</p>
+            <p class="reel__views">136.900<span>Aufrufe, rund</span></p>
+            <p class="reel__more">1.311 Likes, 194 Kommentare</p>
+          </li>
+          <li class="reel" data-player>
+            <div class="reel__frame">
+              <img src="img/posters/vh-02-360.jpg" srcset="img/posters/vh-02-360.jpg 360w, thumbs/vh-02.jpg 540w" sizes="(max-width: 639px) 46vw, (max-width: 1279px) 18vw, 237px" alt="Standbild aus dem KiK-Produkttest in einem Geschäft in Wien" width="540" height="960" loading="lazy">
+              <video src="video/vh-02.mp4" playsinline loop controls preload="none" aria-label="Video: Festtags-Eleganz in Wien im Test" hidden></video>
+              <button class="reelplay" type="button" aria-label="Reel abspielen: KiK-Produkttest für Viral House"><span class="reelplay__disc"><svg width="16" height="16" viewBox="0 0 18 18" aria-hidden="true"><path d="M5 3.2v11.6L14.5 9z" fill="currentColor"/></svg></span></button>
+              <a class="reel__ig" href="https://www.instagram.com/reel/DfIDWJikWXR/" target="_blank" rel="noopener" aria-label="KiK-Produkttest für Viral House auf Instagram ansehen"><svg viewBox="0 0 14 14" aria-hidden="true"><path d="M4 10 10 4M5 4h5v5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+            </div>
+            <h3>Produkttest-Reel mit KiK für Viral House</h3>
+            <p class="reel__hook">„Festtags-Eleganz in Wien im Test“</p>
+            <p class="reel__views">109.000<span>Aufrufe, rund</span></p>
+            <p class="reel__more">1.357 Likes, 412 Kommentare</p>
+          </li>
+          <li class="reel" data-player>
+            <div class="reel__frame">
+              <img src="img/posters/st-04-360.jpg" srcset="img/posters/st-04-360.jpg 360w, thumbs/st-04.jpg 480w" sizes="(max-width: 639px) 46vw, (max-width: 1279px) 18vw, 237px" alt="Standbild aus dem Vorher-Nachher-Reel mit zwei Läufen" width="480" height="854" loading="lazy">
+              <video src="video/st-04.mp4" playsinline loop controls preload="none" aria-label="Video: Day one, one day" hidden></video>
+              <button class="reelplay" type="button" aria-label="Reel abspielen: Vorher-Nachher für meinen Laufkanal"><span class="reelplay__disc"><svg width="16" height="16" viewBox="0 0 18 18" aria-hidden="true"><path d="M5 3.2v11.6L14.5 9z" fill="currentColor"/></svg></span></button>
+              <a class="reel__ig" href="https://www.instagram.com/reel/DcvukqYMEfp/" target="_blank" rel="noopener" aria-label="Vorher-Nachher für meinen Laufkanal auf Instagram ansehen"><svg viewBox="0 0 14 14" aria-hidden="true"><path d="M4 10 10 4M5 4h5v5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+            </div>
+            <h3>Vorher-Nachher-Reel für meinen Laufkanal</h3>
+            <p class="reel__hook">„Day one, one day“</p>
+            <p class="reel__views">102.652<span>Aufrufe</span></p>
+            <p class="reel__more">3.112 Likes, 13 Kommentare, 110 Shares</p>
+          </li>
+        </ul>
+      </div>
+      <ul class="reels">
+        <li class="reel" data-player>
+          <div class="reel__frame">
+            <img src="img/posters/vh-01-360.jpg" srcset="img/posters/vh-01-360.jpg 360w, thumbs/vh-01.jpg 540w" sizes="(max-width: 639px) 46vw, (max-width: 1279px) 18vw, 237px" alt="Standbild aus dem Reel über die House of Banksy Ausstellung in Wien" width="540" height="960" loading="lazy">
+            <video src="video/vh-01.mp4" playsinline loop controls preload="none" aria-label="Video: Banksy in Wien" hidden></video>
+            <button class="reelplay" type="button" aria-label="Reel abspielen: House of Banksy für Viral House"><span class="reelplay__disc"><svg width="16" height="16" viewBox="0 0 18 18" aria-hidden="true"><path d="M5 3.2v11.6L14.5 9z" fill="currentColor"/></svg></span></button>
+            <a class="reel__ig" href="https://www.instagram.com/reel/DfhzTfFmfQZ/" target="_blank" rel="noopener" aria-label="House of Banksy für Viral House auf Instagram ansehen"><svg viewBox="0 0 14 14" aria-hidden="true"><path d="M4 10 10 4M5 4h5v5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+          </div>
+          <h3>Reel über House of Banksy für Viral House</h3>
+          <p class="reel__hook">„Banksy in Wien“</p>
+          <p class="reel__views">101.300<span>Aufrufe, rund</span></p>
+          <p class="reel__more">1.371 Likes, 283 Kommentare</p>
+        </li>
+        <li class="reel" data-player>
+          <div class="reel__frame">
+            <img src="img/posters/st-05-360.jpg" srcset="img/posters/st-05-360.jpg 360w, thumbs/st-05.jpg 480w" sizes="(max-width: 639px) 46vw, (max-width: 1279px) 18vw, 237px" alt="Standbild aus der Challenge mit zwei Läufern" width="480" height="852" loading="lazy">
+            <video src="video/st-05.mp4" playsinline loop controls preload="none" aria-label="Video: Ich glaube, ich laufe einen Kilometer in … Minuten" hidden></video>
+            <button class="reelplay" type="button" aria-label="Reel abspielen: Challenge für meinen Laufkanal"><span class="reelplay__disc"><svg width="16" height="16" viewBox="0 0 18 18" aria-hidden="true"><path d="M5 3.2v11.6L14.5 9z" fill="currentColor"/></svg></span></button>
+            <a class="reel__ig" href="https://www.instagram.com/reel/DaNyCJUobx7/" target="_blank" rel="noopener" aria-label="Challenge für meinen Laufkanal auf Instagram ansehen"><svg viewBox="0 0 14 14" aria-hidden="true"><path d="M4 10 10 4M5 4h5v5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+          </div>
+          <h3>Challenge-Reel für meinen Laufkanal</h3>
+          <p class="reel__hook">„Ich glaube, ich laufe einen Kilometer in … Minuten“</p>
+          <p class="reel__views">61.697<span>Aufrufe</span></p>
+          <p class="reel__more">491 Likes, 18 Kommentare, 33 Shares</p>
+        </li>
+        <li class="reel" data-player>
+          <div class="reel__frame">
+            <img src="img/posters/mms-01-360.jpg" srcset="img/posters/mms-01-360.jpg 360w, thumbs/mms-01.jpg 480w" sizes="(max-width: 639px) 46vw, (max-width: 1279px) 18vw, 237px" alt="Standbild aus dem Interview mit einem Musikproduzenten im Studio" width="480" height="854" loading="lazy">
+            <video src="video/mms-01.mp4" playsinline loop controls preload="none" aria-label="Video: Startbudget 500 Euro als Musikproduzent" hidden></video>
+            <button class="reelplay" type="button" aria-label="Reel abspielen: Interview für die Music &amp; Media School"><span class="reelplay__disc"><svg width="16" height="16" viewBox="0 0 18 18" aria-hidden="true"><path d="M5 3.2v11.6L14.5 9z" fill="currentColor"/></svg></span></button>
+            <a class="reel__ig" href="https://www.instagram.com/reel/DeKaKZtsCpT/" target="_blank" rel="noopener" aria-label="Interview für die Music &amp; Media School auf Instagram ansehen"><svg viewBox="0 0 14 14" aria-hidden="true"><path d="M4 10 10 4M5 4h5v5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+          </div>
+          <h3>Interview-Reel für die Music &amp; Media School</h3>
+          <p class="reel__hook">„Startbudget 500 € als Musikproduzent?!“</p>
+          <p class="reel__views">5.700<span>Aufrufe, rund</span></p>
+          <p class="reel__more">47 Likes, 5 Kommentare</p>
+        </li>
+        <li class="reel" data-player>
+          <div class="reel__frame">
+            <img src="img/posters/d2y-02-360.jpg" srcset="img/posters/d2y-02-360.jpg 360w, thumbs/d2y-02.jpg 480w" sizes="(max-width: 639px) 46vw, (max-width: 1279px) 18vw, 237px" alt="Standbild aus dem POV-Skit für doc2you" width="480" height="854" loading="lazy">
+            <video src="video/d2y-02.mp4" playsinline loop controls preload="none" aria-label="Video: Der Arzttermin, auf den du 3 Monate gewartet hast" hidden></video>
+            <button class="reelplay" type="button" aria-label="Reel abspielen: POV-Skit für doc2you"><span class="reelplay__disc"><svg width="16" height="16" viewBox="0 0 18 18" aria-hidden="true"><path d="M5 3.2v11.6L14.5 9z" fill="currentColor"/></svg></span></button>
+            <a class="reel__ig" href="https://www.instagram.com/reel/Dd_1XedtNex/" target="_blank" rel="noopener" aria-label="POV-Skit für doc2you auf Instagram ansehen"><svg viewBox="0 0 14 14" aria-hidden="true"><path d="M4 10 10 4M5 4h5v5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+          </div>
+          <h3>POV-Reel für doc2you</h3>
+          <p class="reel__hook">„POV: Der Arzttermin, auf den du 3 Monate gewartet hast“</p>
+          <p class="reel__views">2.200<span>Aufrufe, rund</span></p>
+          <p class="reel__more">43 Likes, 1 Kommentar</p>
+        </li>
+        <li class="reel" data-player>
+          <div class="reel__frame">
+            <img src="img/posters/d2y-03-360.jpg" srcset="img/posters/d2y-03-360.jpg 360w, thumbs/d2y-03.jpg 480w" sizes="(max-width: 639px) 46vw, (max-width: 1279px) 18vw, 237px" alt="Standbild aus dem Selbsttest für doc2you" width="480" height="854" loading="lazy">
+            <video src="video/d2y-03.mp4" playsinline loop controls preload="none" aria-label="Video: Wie lange dauert es, telefonisch einen Arzttermin zu buchen?" hidden></video>
+            <button class="reelplay" type="button" aria-label="Reel abspielen: Selbsttest für doc2you"><span class="reelplay__disc"><svg width="16" height="16" viewBox="0 0 18 18" aria-hidden="true"><path d="M5 3.2v11.6L14.5 9z" fill="currentColor"/></svg></span></button>
+            <a class="reel__ig" href="https://www.instagram.com/reel/DePXAfVta34/" target="_blank" rel="noopener" aria-label="Selbsttest für doc2you auf Instagram ansehen"><svg viewBox="0 0 14 14" aria-hidden="true"><path d="M4 10 10 4M5 4h5v5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+          </div>
+          <h3>Selbsttest-Reel für doc2you</h3>
+          <p class="reel__hook">„Wie lange dauert es, telefonisch einen Arzttermin zu buchen?“</p>
+          <p class="reel__views">2.000<span>Aufrufe, rund</span></p>
+          <p class="reel__more">49 Likes, 3 Kommentare</p>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="section" id="zahlen" aria-labelledby="zahlen-h">
+    <div class="wrap">
+      <h2 id="zahlen-h">Über 1,9 Millionen Aufrufe mit zehn Reels</h2>
+      <p class="bignum" role="img" aria-label="1.930.355 Aufrufe zusammen"><span aria-hidden="true"><span class="bignum__full">1.930.355</span><span class="bignum__short"><span>1,9</span> <span>Mio.</span></span></span></p>
+      <div class="grid zahlen__foot"><p class="t-lead span-5 start-8">Dazu kommen über 45.000 Likes und über 1.000 Kommentare. Das stärkste Reel hat 729.121 Aufrufe. Alle Zahlen stammen aus Instagram, Stand November 2026.</p></div>
+    </div>
+  </section>
+
+  <section class="section ground-inverse" id="leistungen" aria-labelledby="leistungen-h">
+    <div class="wrap">
+      <div class="grid grid--top fill">
+        <div class="span-6">
+          <h2 id="leistungen-h">Leistungen für deinen Betrieb</h2>
+          <ul class="svc">
+            <li><h3 class="svc__name">Konzept und Hooks</h3><p>Ich suche Formate, die weit besser liefen als der Rest ihres Kanals, und plane daraus deine Videos.</p></li>
+            <li><h3 class="svc__name">Dreh in deinem Betrieb</h3><p>Ich komme zu dir und drehe dort, wo deine Kunden dich erleben.</p></li>
+            <li><h3 class="svc__name">Schnitt mit Untertiteln</h3><p>Ich schneide selbst, auf den ersten Laut, mit Sound und ohne tote Pausen.</p></li>
+            <li><h3 class="svc__name">Posting nach Plan</h3><p>Auf Wunsch übernehme ich auch das Posten nach einem festen Plan.</p></li>
+          </ul>
+        </div>
+        <figure class="develop span-5 start-8" data-moment="picture-develops"><img src="img/dreh-banksy.jpg" alt="Darstellerin beim Dreh vor dem Plakat der House of Banksy Ausstellung in Wien" width="720" height="540" loading="lazy"></figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="ueber" aria-labelledby="ueber-h">
+    <div class="wrap">
+      <div class="grid grid--top fill">
+        <div class="span-6">
+          <h2 id="ueber-h">Live-Fernsehen und ein eigener Kanal</h2>
+          <div class="stack-4" style="margin-top: var(--s-7)">
+            <p class="t-lead">Ich wohne in Wien und produziere als Einzelunternehmer Videos für Social Media.</p>
+            <p>Nochdazu arbeite ich im Schnitt bei Live-Sportproduktionen fürs Fernsehen, für ORF, Sky Sport Austria und Uppercut Broadcast. Ich schneide Highlights der österreichischen Bundesliga und der Fußball-WM und mache Live-Zeitlupen.</p>
+            <p>Seit fünf Jahren trainiere ich im Gym, dazu kommen Laufen und Triathlon. Das zeige ich auf <a class="link" href="https://www.instagram.com/stickley_running/" target="_blank" rel="noopener">@stickley_running</a>. Partner des Kanals ist Torino Protein.</p>
+          </div>
+          <div class="partners" role="img" aria-label="Partner im Live-Fernsehen: ORF, Sky Sport Austria und Uppercut Broadcast">
+            <div><img src="img/logos/orf.svg" alt="" width="39" height="17" loading="lazy"></div>
+            <div><picture><source media="(max-width: 639px)" srcset="img/logos/sky.svg" width="25" height="16"><img src="img/logos/sky-sport-austria.svg" alt="" width="246" height="30" loading="lazy"></picture></div>
+            <div><img src="img/logos/uppercut-240.png" alt="" width="240" height="80" loading="lazy"></div>
+          </div>
+        </div>
+        <figure class="portrait span-5 start-8"><img src="valentin.jpg" alt="Porträt von Valentin Stickler" width="720" height="900" loading="lazy"></figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="konzept" style="--h: 2" data-moment="pinned-chapters" aria-labelledby="konzept-h">
+    <div class="wrap mo-pc__grid">
+      <div class="mo-pc__text">
+        <h2 id="konzept-h">Vier Grundsätze hinter jedem Reel</h2>
+        <ol class="mo-pc__steps">
+          <li class="mo-pc__step">
+            <h3>Formate, die schon funktioniert haben</h3>
+            <p>Ich suche Videos, die weit besser liefen als der Rest ihres Kanals, und übertrage Aufbau und Tempo auf deinen Betrieb.</p>
+            <figure class="mo-pc__visual"><img src="img/skit-strasse.jpg" srcset="img/skit-strasse-480.jpg 480w, img/skit-strasse.jpg 720w" sizes="(max-width: 639px) 92vw, 628px" alt="Szene aus dem Skit Can I see your Marathon time auf einer Wiener Straße" width="720" height="540" loading="lazy"></figure>
+          </li>
+          <li class="mo-pc__step">
+            <h3>Ein Funnel in drei Stufen</h3>
+            <p>Reichweite bringt neue Leute (TOFU). Inhalte mit Mehrwert binden sie und schaffen Vertrauen (MOFU). Klare Angebote machen aus ihnen Kunden (BOFU).</p>
+            <figure class="mo-pc__visual mo-pc__visual--lit"><div class="funnel" role="img" aria-label="Funnel in drei Stufen: TOFU Reichweite, MOFU Vertrauen, BOFU Verkauf">
+              <div class="funnel__row" style="--w: 100%"><b>TOFU</b><span>Reichweite</span></div>
+              <div class="funnel__row" style="--w: 74%"><b>MOFU</b><span>Vertrauen</span></div>
+              <div class="funnel__row" style="--w: 48%"><b>BOFU</b><span>Verkauf</span></div>
+            </div></figure>
+          </li>
+          <li class="mo-pc__step">
+            <h3>Ein Ansprechpartner bis zum fertigen Video</h3>
+            <p>Ich plane mit dir, komme zum Dreh in deinen Betrieb und liefere fertig geschnitten.</p>
+            <figure class="mo-pc__visual"><img src="img/selbsttest-anruf.jpg" srcset="img/selbsttest-anruf-480.jpg 480w, img/selbsttest-anruf.jpg 720w" sizes="(max-width: 639px) 92vw, 628px" alt="Zwei Darsteller stoppen beim Selbsttest für doc2you die Zeit eines Anrufs" width="720" height="540" loading="lazy"></figure>
+          </li>
+          <li class="mo-pc__step">
+            <h3>Schnitt mit der Genauigkeit des Live-TV</h3>
+            <p>Live gibt es keinen zweiten Versuch. So schneide ich auch: auf den ersten Laut, ohne tote Pausen.</p>
+            <figure class="mo-pc__visual"><img src="img/sky-live.jpg" alt="Szene aus Sky Pitchside beim Linzer Derby" width="480" height="856" loading="lazy"></figure>
+          </li>
+        </ol>
+      </div>
+      <div class="mo-pc__visuals frame"></div>
+    </div>
+  </section>
+</main>
+
+<footer class="footer closing footer--dark ground-inverse" id="kontakt" aria-labelledby="close-h">
+  <div class="wrap">
+    <div class="closing__cta close--type">
+      <div class="section-head--split">
+        <div><h2 id="close-h">Buch einen Call mit mir</h2><p class="t-lead">15 Minuten, kostenlos, mit drei konkreten Ideen für deinen Account. Einstieg ist der 2-Wochen-Test, ohne Abo.</p></div>
+        <a class="btn btn--primary" href="https://calendly.com/stickler-business/new-meeting" target="_blank" rel="noopener">Call buchen<svg class="m-arrow" viewBox="0 0 12 12" aria-hidden="true"><path class="m-arrow__stem" d="M1 6h8"/><path class="m-arrow__head" d="M4.5 2.5 8 6l-3.5 3.5"/></svg></a>
+      </div>
+    </div>
+    <div class="closing__links">
+      <div class="grid footer__grid">
+        <div class="span-4 footer__col"><h3>Seite</h3><ul><li><a href="#arbeit">Reels</a></li><li><a href="#leistungen">Leistungen</a></li><li><a href="#ueber">Über mich</a></li><li><a href="#konzept">Arbeitsweise</a></li></ul></div>
+        <div class="span-4 footer__col"><h3>Kontakt</h3><ul><li><a href="mailto:stickler.business@gmail.com">E-Mail schreiben</a></li><li><a href="https://wa.me/436802304895" target="_blank" rel="noopener">WhatsApp</a></li><li><a href="tel:+436802304895">Anrufen</a></li></ul></div>
+        <div class="span-4 footer__col"><h3>Instagram</h3><ul><li><a href="https://www.instagram.com/stickley_running/" target="_blank" rel="noopener">@stickley_running</a></li></ul></div>
+      </div>
+    <div class="legal" id="rechtliches">
+      <h2 id="legal-h" class="t-lead">Impressum und Datenschutz</h2>
+      <details id="impressum">
+      <summary>Impressum</summary>
+      <div class="legal-body">
+        <p><strong>Medieninhaber &amp; Diensteanbieter (§ 5 ECG, § 25 MedienG):</strong><br>
+        Valentin Laurence Stickler, Einzelunternehmer<br>
+        Aßmayergasse 18–20/29, 1120 Wien, Österreich</p>
+        <p>Telefon: <a href="tel:+436802304895">+43 680 230 4895</a><br>
+        E-Mail: <a href="mailto:stickler.business@gmail.com">stickler.business@gmail.com</a></p>
+        <p><strong>Unternehmensgegenstand:</strong> Filmproduktion (Social-Media- und Video-Content)<br>
+        <strong>Gewerbeberechtigung:</strong> Filmproduktion (freies Gewerbe) · GISA-Zahl: 38043499<br>
+        <strong>Mitgliedschaft:</strong> Wirtschaftskammer Wien, Fachverband Film- und Musikwirtschaft<br>
+        <strong>Gewerbebehörde:</strong> Magistratisches Bezirksamt für den 12. Bezirk, Wien<br>
+        <strong>Anwendbare Rechtsvorschriften:</strong> Gewerbeordnung 1994 (GewO), abrufbar unter <a href="https://www.ris.bka.gv.at" target="_blank" rel="noopener">ris.bka.gv.at</a></p>
+        <p>Umsatzsteuerbefreit als Kleinunternehmer gemäß § 6 Abs. 1 Z 27 UStG.</p>
+        <p><strong>Blattlinie:</strong> Präsentation der Leistungen und Referenzen von VLS, Valentin Stickler.</p>
+      </div>
+    </details>
+      <details id="datenschutz">
+      <summary>Datenschutzerklärung</summary>
+      <div class="legal-body">
+        <p><strong>Verantwortlicher (Art. 4 Z 7 DSGVO):</strong> Valentin Laurence Stickler, Aßmayergasse 18–20/29, 1120 Wien, <a href="mailto:stickler.business@gmail.com">stickler.business@gmail.com</a>, <a href="tel:+436802304895">+43 680 230 4895</a>.</p>
+        <p><strong>Keine Cookies, kein Tracking:</strong> Diese Website setzt keine Cookies, verwendet keine Analyse-Tools und bindet keine Inhalte von Drittservern ein. Alle Schriften, Bilder und Videos werden lokal von dieser Website geladen. Beim Aufruf werden keine Daten an Google oder andere Dritte übertragen.</p>
+        <p><strong>Hosting und Server-Logfiles:</strong> Diese Website wird bei GitHub Inc. (GitHub Pages, 88 Colin P. Kelly Jr. St, San Francisco, CA 94107, USA) gehostet. Beim Aufruf verarbeitet GitHub technisch notwendige Daten (IP-Adresse, Datum und Uhrzeit, aufgerufene Seite, Browser-Typ) zur Sicherstellung des Betriebs. Rechtsgrundlage: berechtigtes Interesse (Art. 6 Abs. 1 lit. f DSGVO). Die Übermittlung in die USA stützt sich auf das EU-U.S. Data Privacy Framework, unter dem GitHub zertifiziert ist. Diese Daten werden nicht mit anderen Datenquellen zusammengeführt.</p>
+        <p><strong>Kontaktaufnahme:</strong> Wenn du uns per E-Mail, Telefon oder WhatsApp kontaktierst, verarbeiten wir deine Angaben (Name, Kontaktdaten, Inhalt der Anfrage) zur Bearbeitung der Anfrage und für Anschlussfragen. Rechtsgrundlage: Vertragsanbahnung (Art. 6 Abs. 1 lit. b DSGVO). Die Daten werden gelöscht, sobald sie für die Bearbeitung nicht mehr erforderlich sind und keine gesetzlichen Aufbewahrungspflichten bestehen.</p>
+        <p><strong>Terminbuchung (Calendly):</strong> Für die Terminvereinbarung verlinken wir auf Calendly, einen Dienst der Calendly LLC (USA). Erst wenn du den Buchungslink öffnest und dort Daten eingibst, verarbeitet Calendly diese in eigener Verantwortung; es gilt die <a href="https://calendly.com/privacy" target="_blank" rel="noopener">Datenschutzerklärung von Calendly</a>. Die Übermittlung in die USA stützt sich auf das EU-U.S. Data Privacy Framework.</p>
+        <p><strong>Externe Links:</strong> Links zu Instagram (Meta Platforms Ireland Ltd.) und WhatsApp (WhatsApp Ireland Ltd.) führen zu externen Diensten mit eigenen Datenschutzbestimmungen. Beim bloßen Betrachten dieser Website werden keine Daten an diese Dienste übertragen.</p>
+        <p><strong>Deine Rechte:</strong> Du hast das Recht auf Auskunft, Berichtigung, Löschung, Einschränkung der Verarbeitung, Datenübertragbarkeit und Widerspruch. Wende dich dazu an die oben genannten Kontaktdaten. Außerdem hast du das Recht auf Beschwerde bei der österreichischen Datenschutzbehörde (<a href="https://www.dsb.gv.at" target="_blank" rel="noopener">dsb.gv.at</a>).</p>
+      </div>
+    </details>
+    </div>
+      <div class="footer__legal">
+        <div class="footer__legal-links"><span>&copy; 2026 Valentin Stickler, Wien</span><a href="#impressum">Impressum</a><a href="#datenschutz">Datenschutz</a></div>
+        <a class="footer__big" href="#top" aria-label="VLS, zurück nach oben"><img src="img/vls-mark-weiss.png" alt="" width="371" height="153" loading="lazy"></a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<script type="module" src="assets/system.js"></script>
+<script type="module" src="assets/motion/motion.js"></script>
+<script type="module" src="assets/layout/layout.js"></script>
+<script>
+  /* Reels abspielen: Klick auf das Standbild startet das Video mit Ton an Ort und Stelle; es läuft immer nur eines. */
+  (function () {
+    var players = document.querySelectorAll("[data-player]");
+    var current = null;
+    function stop(p) {
+      var v = p.querySelector("video"); if (!v) return;
+      v.pause(); v.hidden = true;
+      var b = p.querySelector(".reelplay"); if (b) b.hidden = false;
+      var img = p.querySelector("img"); if (img) img.hidden = false;
+    }
+    players.forEach(function (p) {
+      var b = p.querySelector(".reelplay"), v = p.querySelector("video"), img = p.querySelector("img");
+      if (!b || !v) return;
+      b.addEventListener("click", function () {
+        if (current && current !== p) stop(current);
+        current = p;
+        v.hidden = false; b.hidden = true; if (img) img.hidden = true;
+        v.muted = false;
+        var r = v.play(); if (r && r.catch) r.catch(function () { v.muted = true; v.play(); });
+        v.focus({ preventScroll: true });
+      });
+    });
+    if ("IntersectionObserver" in window) {
+      var io = new IntersectionObserver(function (en) {
+        en.forEach(function (e) { if (!e.isIntersecting && current === e.target) { stop(current); current = null; } });
+      }, { threshold: 0 });
+      players.forEach(function (p) { io.observe(p); });
+    }
+  })();
+</script>
+<script>
+addEventListener('click',function(e){var a=e.target.closest('a[href="#impressum"],a[href="#datenschutz"]');if(a){var d=document.querySelector(a.getAttribute('href'));if(d)d.open=true;}});
+function auf(){if(location.hash==='#impressum'||location.hash==='#datenschutz'){var d=document.querySelector(location.hash);if(d)d.open=true;}}
+auf();addEventListener('hashchange',auf);
+</script>
+</body>
+</html>
