@@ -1,0 +1,54 @@
+@font-face{font-family:"Schibsted";src:url("../media/fonts/schibsted-latin.woff2") format("woff2");font-weight:400 900;font-display:swap;unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+2000-206F,U+20AC,U+2122,U+2212}
+@font-face{font-family:"Schibsted";src:url("../media/fonts/schibsted-latin-ext.woff2") format("woff2");font-weight:400 900;font-display:swap;unicode-range:U+0100-024F,U+1E00-1EFF,U+20A0-20AB,U+20AD-20CF}
+@font-face{font-family:"Archivo Black";src:url("../media/fonts/archivo-black.woff2") format("woff2");font-display:swap}
+@font-face{font-family:"Anton";src:url("../media/fonts/Anton-Regular.ttf") format("truetype");font-display:swap}
+@font-face{font-family:"Instrument Serif";src:url("../media/fonts/InstrumentSerif-Italic.ttf") format("truetype");font-style:italic;font-display:swap}
+@font-face{font-family:"Inter Tight";src:url("../media/fonts/InterTight.ttf") format("truetype");font-weight:100 900;font-display:swap}
+
+:root{--blau:#1a4be0;--blau-tief:#0f2f9c;--ink:#111214;--papier:#f4f2ec;--weiss:#fff;--wrap:min(1240px,calc(100vw - 48px));--ease:cubic-bezier(.2,.7,.1,1)}
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+body{margin:0;font-family:"Schibsted",system-ui,sans-serif;font-size:18px;line-height:1.55;color:var(--ink);-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
+img,video{display:block;max-width:100%}
+a{color:inherit}
+h1,h2,h3{margin:0;font-weight:800;letter-spacing:-.02em;line-height:1.02;text-wrap:balance}
+p{margin:0;text-wrap:pretty}
+.wrap{width:var(--wrap);margin-inline:auto}
+.skip{position:absolute;left:12px;top:-60px;z-index:99;background:#fff;color:#000;padding:10px 14px;border-radius:8px}
+.skip:focus{top:12px}
+:focus-visible{outline:3px solid #ffb800;outline-offset:3px}
+
+/* Knöpfe */
+.btn{display:inline-flex;align-items:center;gap:.6em;min-height:52px;padding:0 26px;border-radius:999px;font-weight:700;font-size:17px;text-decoration:none;border:2px solid transparent;transition:transform .18s var(--ease),background .18s,color .18s,box-shadow .18s;cursor:pointer;white-space:nowrap}
+.btn:hover{transform:translateY(-2px)}
+.btn:active{transform:translateY(1px) scale(.98)}
+.btn svg{width:18px;height:18px;transition:transform .2s var(--ease)}
+.btn:hover svg{transform:translateX(3px)}
+
+/* Reel im Handy */
+.phone{position:relative;aspect-ratio:9/16;border-radius:26px;overflow:hidden;background:#000;box-shadow:0 0 0 6px #0b0b0c,0 30px 60px -20px rgba(0,0,0,.55)}
+.phone video,.phone img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+a.reel{display:block;text-decoration:none;color:inherit;transition:transform .25s var(--ease)}
+a.reel:hover{transform:translateY(-4px)}
+a.reel .phone video{transition:transform .5s var(--ease)}
+a.reel:hover .phone video{transform:scale(1.03)}
+.views{font-variant-numeric:tabular-nums;font-weight:800;letter-spacing:-.02em}
+
+/* Logos */
+.logos{display:flex;flex-wrap:wrap;align-items:center;gap:28px 44px}
+.logos img{height:34px;width:auto;opacity:.92;transition:opacity .2s,transform .2s}
+.logos img:hover{opacity:1;transform:translateY(-2px)}
+
+/* Einstieg einmal beim Laden */
+@keyframes rise{from{opacity:0;transform:translateY(40px)}to{opacity:1;transform:none}}
+@keyframes fade{from{opacity:0}to{opacity:1}}
+@keyframes slideL{from{opacity:0;transform:translateX(80px)}to{opacity:1;transform:none}}
+@keyframes zoomOut{from{transform:scale(1.12)}to{transform:scale(1)}}
+[data-in]{animation:rise .9s var(--ease) both}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+
+.underline{text-decoration:none;background:linear-gradient(currentColor,currentColor) 0 100%/0 2px no-repeat;transition:background-size .3s var(--ease)}
+.underline:hover{background-size:100% 2px}
+
+.footer-line{font-size:14px;opacity:.7}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
